@@ -121,6 +121,24 @@ export default function CaseStudyPage({ params }: { params: Params }) {
       )}
 
       {k && (
+        <Section title={k.techTitle}>
+          <p className="max-w-[70ch] text-sm leading-relaxed text-muted">{k.techIntro}</p>
+          {/* The layers, top to bottom, numbered like the evaluation steps further down. */}
+          <ol className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {k.tech.map(([head, lines], i) => (
+              <li key={head} className="glass rounded-xl p-5">
+                <p className="font-mono text-xs text-violet">{String(i + 1).padStart(2, "0")}</p>
+                <p className="mt-2 font-semibold leading-snug">{head}</p>
+                <ul className="mt-2 grid gap-1.5 text-sm leading-relaxed text-muted">
+                  {lines.map((line) => <li key={line.slice(0, 30)}>{line}</li>)}
+                </ul>
+              </li>
+            ))}
+          </ol>
+        </Section>
+      )}
+
+      {k && (
         <Section title={k.posterTitle}>
           <p className="max-w-[70ch] text-sm leading-relaxed text-muted">{k.posterHint}</p>
           {/* The poster is a self-contained page from the project itself, so it is embedded as is. */}
