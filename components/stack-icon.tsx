@@ -27,11 +27,17 @@ const monograms: Record<string, string> = {
   Laravel: "LV",
   PHP: "PHP",
   MySQL: "SQL",
+  Instructor: "INS",
+  Jinja: "JJ",
+  pytest: "PT",
+  uv: "uv",
+  ruff: "RF",
 }
 
 // Products that share their family's mark (Azure OpenAI is OpenAI on Azure, Cosmos DB is an Azure service).
 const aliases: Record<string, string> = {
   "Azure OpenAI": "OpenAI",
+  GPT: "OpenAI",
   "Cosmos DB": "Azure",
 }
 

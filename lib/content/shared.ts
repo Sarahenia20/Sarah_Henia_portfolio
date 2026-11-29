@@ -35,7 +35,7 @@ export const systemFacts: Record<
   },
   "market-intelligence": {
     org: "The SamurAI",
-    stack: ["Python", "FastAPI", "Pydantic", "SurrealDB", "Kong", "LiteLLM", "OpenRouter", "Claude", "OpenAI", "Gemini", "scikit-learn", "OpenTelemetry", "Arize Phoenix", "Docker", "Caddy", "Odoo"],
+    stack: ["Python", "FastAPI", "Pydantic", "SurrealDB", "Kong", "LiteLLM", "OpenRouter", "Claude", "GPT", "Gemini", "Instructor", "scikit-learn", "OpenTelemetry", "Arize Phoenix", "Jinja", "Docker", "Caddy", "Odoo", "pytest", "uv", "ruff"],
     logo: "/logos/samurai-white.svg",
     accent: "violet",
   },
