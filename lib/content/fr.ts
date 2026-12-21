@@ -272,7 +272,7 @@ export const fr: Dictionary = {
       title: "Système de campagnes agentique",
       subtitle: "Un événement de l'actualité devient une campagne chiffrée et notée pour un produit partenaire. Les agents préparent tout ; une personne valide la piste, une personne appuie sur « Lancer », et c'est seulement alors que quoi que ce soit est acheté ou envoyé.",
       role: "Architecte et responsable : le problème, la conception, l'ordre de construction et ses règles, chaque décision consignée, chaque étape relue. Le code a été écrit par des agents de code IA que j'ai dirigés.",
-      period: "Septembre à novembre 2026. Repensé en campagnes après la première démo aux parties prenantes. Construit et testé, avec une première exécution réelle sur de vraies actualités. Pas encore déployé.",
+      period: "Septembre à novembre 2026. Repensé en campagnes après la première démo aux parties prenantes. Construit et testé, avec une première exécution réelle sur de vraies actualités, puis exécuté une fois de bout en bout, de l'actualité au CRM Odoo, sur un client fictif. Pas encore déployé.",
       status: "pilot",
       resume: [
         "Conçu l'architecture d'un système de vente multi-agents : trois agents et un juge IA indépendant, un seul graphe de connaissances, et une seule passerelle pour chaque appel de modèle et d'outil.",
@@ -326,6 +326,7 @@ export const fr: Dictionary = {
         "L'humain dans la boucle est un choix de conception sur l'endroit, pas sur la fréquence. Valider chaque élément fatigue les gens et leur apprend à cliquer. Une seule décision, là où l'argent est dépensé et où des personnes sont contactées, est une décision que les gens prennent vraiment.",
         "L'économie a sa place dans le résultat. Une campagne qui montre son coût, son retour attendu et quels chiffres sont encore des hypothèses, c'est quelque chose à quoi une entreprise peut dire oui.",
         "Diriger des agents de code IA, c'est un travail d'architecture. Découper un système en étapes qu'un agent peut construire sans risque, écrire des règles qu'il ne peut pas contourner, et tout relire avant la fusion : c'est ce qui a gardé cohérent le travail en parallèle.",
+        "Une exécution complète sur de vrais composants révèle ce que les simulations cachent. Sur un client fictif, avec des remplaçants gratuits pour les outils payants, toute la chaîne a tourné de l'actualité au CRM, chaque validation humaine en place, et a fait apparaître une vraie limite : Odoo 18 refuse de créer un contact pour un utilisateur qui ne peut que lire et créer. Ce choix revient désormais à chaque client.",
         "La simplicité est une fonctionnalité. La première console montrait tout ce que le système savait. La seconde montre un seul parcours et une seule action suivante, et range l'ingénierie derrière un interrupteur.",
       ],
     },
