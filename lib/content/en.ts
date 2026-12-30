@@ -10,7 +10,7 @@ export const en = {
   nav: { work: "Work", journey: "Journey", about: "About", contact: "Contact", resume: "Resume" },
   a11y: { skip: "Skip to content", theme: "Switch theme", language: "Language", menu: "Menu" },
   hero: {
-    status: "Available · Tunis · open to relocation",
+    status: "Available · open to relocation",
     name: "Sarah Henia",
     role: "AI Solutions & Software Engineer",
     // The accent word is set in italic serif.
@@ -177,10 +177,10 @@ export const en = {
       "I work across the stack: Python and FastAPI, C# and .NET, Angular and TypeScript, SurrealDB, Redis and SQL Server, deployed on AWS and Azure. I present in Arabic, English and French, to engineers and to executives.",
     ],
     facts: {
-      location: ["Based in", "Tunis, Tunisia · open to relocation"],
       languages: ["Languages", "Arabic (native) · English (C1) · French (B2)"],
       education: ["Education", "National Diploma of Engineer in Computer Science, ESPRIT (2026) · Bachelor's in Business Computing (E-Business), ESSECT (2023)"],
       certs: ["Certifications", "Cisco CCNA (2024) · AWS Certified Cloud Practitioner (2025)"],
+      studying: ["Studying for", "IAPP AIGP (Artificial Intelligence Governance Professional) · Next: Microsoft Azure AI Engineer Associate (AI-102)"],
       nvidia: ["NVIDIA Deep Learning Institute (2025)", "Adversarial Machine Learning · Building RAG Agents with LLMs · Fundamentals of Deep Learning · Applications of AI for Predictive Maintenance"],
     },
   },

@@ -95,7 +95,6 @@ export default function LocaleLayout({ children, params }: { children: React.Rea
       { "@type": "CollegeOrUniversity", name: "ESSECT" },
     ],
     knowsLanguage: ["ar", "en", "fr"],
-    address: { "@type": "PostalAddress", addressLocality: "Tunis", addressCountry: "TN" },
   }
 
   return (
