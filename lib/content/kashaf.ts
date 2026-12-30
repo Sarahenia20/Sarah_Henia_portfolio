@@ -59,7 +59,7 @@ const en = {
     ]],
     ["Tools that act", [
       "Odoo CRM over XML-RPC, through a dedicated least-privilege user that can only read and create, plus an allow-list in code: two locks. Odoo 18 also needs write rights to create a contact; that right is added only when a client chooses it.",
-      "Outreach by email over SMTP, and LinkedIn through the outreach tool's webhook via Kong. Replies are read from the outreach mailbox.",
+      "Outreach by email over SMTP; replies are read from the outreach mailbox. A LinkedIn outreach route through Kong is built but was not connected in the pilot.",
       "Placeholders are filled per person just before sending. A message that still has one is refused.",
     ]],
     ["Triggers", [
@@ -173,7 +173,7 @@ const fr: KashafExtras = {
     ]],
     ["Les outils qui agissent", [
       "Le CRM Odoo via XML-RPC, par un utilisateur dédié au moindre privilège qui ne peut que lire et créer, plus une liste blanche dans le code : deux verrous. Odoo 18 exige aussi le droit de modification pour créer un contact ; ce droit n'est ajouté que si le client le choisit.",
-      "La prospection par e-mail via SMTP, et LinkedIn par le webhook de l'outil de prospection, via Kong. Les réponses sont lues dans la boîte de prospection.",
+      "La prospection par e-mail via SMTP ; les réponses sont lues dans la boîte de prospection. Une route de prospection LinkedIn via Kong est construite mais n'a pas été connectée pendant le pilote.",
       "Les champs sont remplis pour chaque personne juste avant l'envoi. Un message qui en contient encore un est refusé.",
     ]],
     ["Déclencheurs", [
@@ -285,7 +285,7 @@ const ar: KashafExtras = {
     ]],
     ["الأدوات التي تنفّذ", [
       "Odoo CRM عبر XML-RPC، من خلال مستخدم مخصص بأقل الصلاحيات لا يستطيع إلا القراءة والإنشاء، وقائمة مسموح بها في الكود: قفلان. ويحتاج Odoo 18 أيضاً إلى صلاحية التعديل لإنشاء جهة اتصال؛ ولا تُضاف هذه الصلاحية إلا إذا اختارها العميل.",
-      "التواصل بالبريد الإلكتروني عبر SMTP، وعلى LinkedIn عبر webhook أداة التواصل من خلال Kong. وتُقرأ الردود من صندوق بريد التواصل.",
+      "التواصل بالبريد الإلكتروني عبر SMTP، وتُقرأ الردود من صندوق بريد التواصل. ومسار التواصل عبر LinkedIn من خلال Kong مبنيّ لكنه لم يُوصَل خلال التجربة.",
       "تُملأ الحقول لكل شخص قبل الإرسال مباشرة. والرسالة التي ما زال فيها حقل تُرفض.",
     ]],
     ["المشغّلات", [
