@@ -1,10 +1,10 @@
 import type { MetadataRoute } from "next"
 import { locales, siteUrl } from "@/lib/i18n/config"
-import { systems } from "@/lib/content/shared"
+import { earlierProjects, systems } from "@/lib/content/shared"
 
 // One entry per page per language, each listing its translations for search engines.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = ["", ...systems.map((s) => `/work/${s}`)]
+  const paths = ["", ...systems.map((s) => `/work/${s}`), ...earlierProjects.map((p) => `/projects/${p.key}`)]
   const now = new Date()
   return paths.flatMap((path) =>
     locales.map((locale) => ({
