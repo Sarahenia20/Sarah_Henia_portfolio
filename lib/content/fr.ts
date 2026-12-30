@@ -10,7 +10,7 @@ export const fr: Dictionary = {
   nav: { work: "Réalisations", journey: "Parcours", about: "À propos", contact: "Contact", resume: "CV" },
   a11y: { skip: "Aller au contenu", theme: "Changer de thème", language: "Langue", menu: "Menu" },
   hero: {
-    status: "Disponible · Tunis · mobilité internationale",
+    status: "Disponible · mobilité internationale",
     name: "Sarah Henia",
     role: "Ingénieure Solutions IA & Logiciel",
     pitch: {
@@ -176,10 +176,10 @@ export const fr: Dictionary = {
       "Je travaille sur toute la pile : Python et FastAPI, C# et .NET, Angular et TypeScript, SurrealDB, Redis et SQL Server, déployés sur AWS et Azure. Je présente en arabe, en anglais et en français, aux ingénieurs comme aux dirigeants.",
     ],
     facts: {
-      location: ["Basée à", "Tunis, Tunisie · mobilité internationale"],
       languages: ["Langues", "Arabe (langue maternelle) · Anglais (C1) · Français (B2)"],
       education: ["Formation", "Diplôme National d'Ingénieur en informatique, ESPRIT (2026) · Licence en informatique de gestion (E-Business), ESSECT (2023)"],
       certs: ["Certifications", "Cisco CCNA (2024) · AWS Certified Cloud Practitioner (2025)"],
+      studying: ["En préparation", "IAPP AIGP (Artificial Intelligence Governance Professional) · Ensuite : Microsoft Azure AI Engineer Associate (AI-102)"],
       nvidia: ["NVIDIA Deep Learning Institute (2025)", "Adversarial Machine Learning · Building RAG Agents with LLMs · Fundamentals of Deep Learning · Applications of AI for Predictive Maintenance"],
     },
   },

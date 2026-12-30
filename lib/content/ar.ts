@@ -10,7 +10,7 @@ export const ar: Dictionary = {
   nav: { work: "الأعمال", journey: "المسار", about: "نبذة", contact: "تواصل", resume: "السيرة الذاتية" },
   a11y: { skip: "الانتقال إلى المحتوى", theme: "تبديل المظهر", language: "اللغة", menu: "القائمة" },
   hero: {
-    status: "متاحة · تونس · مستعدة للانتقال",
+    status: "متاحة · مستعدة للانتقال",
     name: "سارة هنية",
     role: "مهندسة حلول ذكاء اصطناعي وبرمجيات",
     pitch: {
@@ -175,10 +175,10 @@ export const ar: Dictionary = {
       "أعمل على كامل المكدس: Python وFastAPI، C# و.NET، Angular وTypeScript، SurrealDB وRedis وSQL Server، منشورة على AWS وAzure. وأقدّم بالعربية والإنجليزية والفرنسية، للمهندسين وللمديرين التنفيذيين.",
     ],
     facts: {
-      location: ["المقر", "تونس، تونس · مستعدة للانتقال"],
       languages: ["اللغات", "العربية (الأم) · الإنجليزية (C1) · الفرنسية (B2)"],
       education: ["التعليم", "الشهادة الوطنية للمهندس في الإعلامية، ESPRIT (2026) · إجازة في إعلامية التصرف، ESSECT (2023)"],
       certs: ["الشهادات", "Cisco CCNA (2024) · AWS Certified Cloud Practitioner (2025)"],
+      studying: ["قيد التحضير", "IAPP AIGP (Artificial Intelligence Governance Professional) · التالي: Microsoft Azure AI Engineer Associate (AI-102)"],
       nvidia: ["NVIDIA Deep Learning Institute (2025)", "Adversarial Machine Learning · Building RAG Agents with LLMs · Fundamentals of Deep Learning · Applications of AI for Predictive Maintenance"],
     },
   },

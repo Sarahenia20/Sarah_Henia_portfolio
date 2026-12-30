@@ -1,12 +1,12 @@
-import { BadgeCheck, Cpu, GraduationCap, Languages, MapPin, type LucideIcon } from "lucide-react"
+import { BadgeCheck, BookOpen, Cpu, GraduationCap, Languages, type LucideIcon } from "lucide-react"
 import type { Dictionary } from "@/lib/content"
 import SectionHeading from "./section-heading"
 
 const icons: Record<string, LucideIcon> = {
-  location: MapPin,
   languages: Languages,
   education: GraduationCap,
   certs: BadgeCheck,
+  studying: BookOpen,
   nvidia: Cpu,
 }
 
@@ -33,8 +33,8 @@ export default function About({ t }: { t: Dictionary }) {
         <ul className="grid content-start gap-3 lg:mt-14">
           {facts.map(([key, [label, value]]) => {
             const Icon = icons[key] ?? BadgeCheck
-            // The NVIDIA value is a list joined with dots; show it as separate lines.
-            const lines = key === "nvidia" ? value.split(" · ") : [value]
+            // The NVIDIA and studying values are lists joined with dots; show it as separate lines.
+            const lines = key === "nvidia" || key === "studying" ? value.split(" · ") : [value]
             return (
               <li key={key} className="glass flex gap-4 rounded-xl p-4 md:p-5">
                 <span className="flex h-10 w-10 flex-none items-center justify-center rounded-lg border border-line bg-bg/60 text-blue">
