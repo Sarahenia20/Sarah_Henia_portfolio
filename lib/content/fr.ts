@@ -179,6 +179,7 @@ export const fr: Dictionary = {
       languages: ["Langues", "Arabe (langue maternelle) · Anglais (C1) · Français (B2)"],
       education: ["Formation", "Diplôme National d'Ingénieur en informatique, ESPRIT (2026) · Licence en informatique de gestion (E-Business), ESSECT (2023)"],
       certs: ["Certifications", "Cisco CCNA (2024) · AWS Certified Cloud Practitioner (2025)"],
+      studying: ["En préparation", "IAPP AIGP (Artificial Intelligence Governance Professional) · Ensuite : Microsoft Azure AI Engineer Associate (AI-102)"],
       nvidia: ["NVIDIA Deep Learning Institute (2025)", "Adversarial Machine Learning · Building RAG Agents with LLMs · Fundamentals of Deep Learning · Applications of AI for Predictive Maintenance"],
     },
   },
