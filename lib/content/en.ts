@@ -180,7 +180,6 @@ export const en = {
       languages: ["Languages", "Arabic (native) · English (C1) · French (B2)"],
       education: ["Education", "National Diploma of Engineer in Computer Science, ESPRIT (2026) · Bachelor's in Business Computing (E-Business), ESSECT (2023)"],
       certs: ["Certifications", "Cisco CCNA (2024) · AWS Certified Cloud Practitioner (2025)"],
-      studying: ["Studying for", "IAPP AIGP (Artificial Intelligence Governance Professional) · Next: Microsoft Azure AI Engineer Associate (AI-102)"],
       nvidia: ["NVIDIA Deep Learning Institute (2025)", "Adversarial Machine Learning · Building RAG Agents with LLMs · Fundamentals of Deep Learning · Applications of AI for Predictive Maintenance"],
     },
   },

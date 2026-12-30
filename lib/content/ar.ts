@@ -178,7 +178,6 @@ export const ar: Dictionary = {
       languages: ["اللغات", "العربية (الأم) · الإنجليزية (C1) · الفرنسية (B2)"],
       education: ["التعليم", "الشهادة الوطنية للمهندس في الإعلامية، ESPRIT (2026) · إجازة في إعلامية التصرف، ESSECT (2023)"],
       certs: ["الشهادات", "Cisco CCNA (2024) · AWS Certified Cloud Practitioner (2025)"],
-      studying: ["قيد التحضير", "IAPP AIGP (Artificial Intelligence Governance Professional) · التالي: Microsoft Azure AI Engineer Associate (AI-102)"],
       nvidia: ["NVIDIA Deep Learning Institute (2025)", "Adversarial Machine Learning · Building RAG Agents with LLMs · Fundamentals of Deep Learning · Applications of AI for Predictive Maintenance"],
     },
   },
