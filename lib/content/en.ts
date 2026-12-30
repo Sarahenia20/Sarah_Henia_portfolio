@@ -274,7 +274,7 @@ export const en = {
       title: "Agentic Campaign System",
       subtitle: "An event in the news becomes a costed, scored campaign for one partner product. Agents prepare everything; a person approves the lead, one person presses Launch, and only then is anything bought or sent.",
       role: "Architect and owner: the problem, the design, the build order and its rules, every decision recorded, every step reviewed. The code was written by AI coding agents I directed.",
-      period: "September to November 2026. Rewired into campaigns after the first stakeholder demo. Built and tested, with a first live run on real news. Not yet deployed.",
+      period: "September to November 2026. Rewired into campaigns after the first stakeholder demo. Built and tested, with a first live run on real news, then run once end to end, from the news to the Odoo CRM, on a fictional client. Not yet deployed.",
       status: "pilot",
       resume: [
         "Architected a multi-agent sales system: three agents and an independent AI judge, one knowledge graph, and one gateway for every model and tool call.",
@@ -328,6 +328,7 @@ export const en = {
         "Human-in-the-loop is a design choice about where, not how often. Approving every item tires people and teaches them to click. One decision, at the point where money is spent and people are contacted, is a decision people actually make.",
         "Economics belongs in the output. A campaign that shows its cost, its expected return and which numbers are still guesses is something a business can say yes to.",
         "Directing AI coding agents is architecture work. Splitting a system into steps an agent can build safely, writing rules it cannot bend, and reviewing everything before it merges is what kept parallel work coherent.",
+        "A full run on real parts finds what mocks hide. On a fictional client, with free stand-ins for the paid tools, the whole chain ran from the news to the CRM with every human gate in place, and it surfaced one real limit: Odoo 18 will not create a contact for a user that can only read and create. That choice now goes to each client.",
         "Simplicity is a feature. The first console showed everything the system knew. The second shows one path and one next action, and puts the engineering behind a switch.",
       ],
     },

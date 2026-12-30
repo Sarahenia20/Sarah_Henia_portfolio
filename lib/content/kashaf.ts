@@ -58,7 +58,7 @@ const en = {
       "Configuration shows only \"connected: yes or no\". The console never touches a key.",
     ]],
     ["Tools that act", [
-      "Odoo CRM over XML-RPC, through a dedicated least-privilege user that can only read and create, plus an allow-list in code: two locks.",
+      "Odoo CRM over XML-RPC, through a dedicated least-privilege user that can only read and create, plus an allow-list in code: two locks. Odoo 18 also needs write rights to create a contact; that right is added only when a client chooses it.",
       "Outreach by email over SMTP, and LinkedIn through the outreach tool's webhook via Kong. Replies are read from the outreach mailbox.",
       "Placeholders are filled per person just before sending. A message that still has one is refused.",
     ]],
@@ -86,7 +86,7 @@ const en = {
   evalIntro:
     "Before the rewiring, Kashaf found leads, and its quality was built on evaluation. That loop still holds for the finder: every change is measured against the last, article by article. The agent never grades itself: code checks the exact rules, a stronger model judges the fuzzy quality, and a person audits the judge.",
   evalSteps: [
-    ["Measure", "The finder was measured against a stronger AI judge on the same real articles, with people's blind labels as the final measure. It missed nothing, but it raised too many false alarms."],
+    ["Measure", "The finder was measured against a stronger AI judge on the same real articles, whose labels I accepted as the reference: agreement with that judge, not accuracy against human labels. It missed nothing, but it raised too many false alarms."],
     ["Read the failures", "The false alarms had a pattern: regulator announcements and vendor news read as a buyer's need."],
     ["Change one thing", "One rule in the finder's prompt: a regulator's or a vendor's announcement is a lead only if a named buyer has a need."],
     ["Compare, article by article", "The rule removed some false alarms, but it also dropped real leads, one of them already approved by a person. On average it looked like a cleanup; article by article, it would have cost real deals. Not promoted: the loop stopped it before it shipped."],
@@ -172,7 +172,7 @@ const fr: KashafExtras = {
       "La configuration n'affiche que « connecté : oui ou non ». La console ne touche jamais une clé.",
     ]],
     ["Les outils qui agissent", [
-      "Le CRM Odoo via XML-RPC, par un utilisateur dédié au moindre privilège qui ne peut que lire et créer, plus une liste blanche dans le code : deux verrous.",
+      "Le CRM Odoo via XML-RPC, par un utilisateur dédié au moindre privilège qui ne peut que lire et créer, plus une liste blanche dans le code : deux verrous. Odoo 18 exige aussi le droit de modification pour créer un contact ; ce droit n'est ajouté que si le client le choisit.",
       "La prospection par e-mail via SMTP, et LinkedIn par le webhook de l'outil de prospection, via Kong. Les réponses sont lues dans la boîte de prospection.",
       "Les champs sont remplis pour chaque personne juste avant l'envoi. Un message qui en contient encore un est refusé.",
     ]],
@@ -200,7 +200,7 @@ const fr: KashafExtras = {
   evalIntro:
     "Avant la refonte, Kashaf trouvait des pistes, et sa qualité reposait sur l'évaluation. Cette boucle vaut toujours pour le chercheur : chaque changement est mesuré face au précédent, article par article. L'agent ne s'évalue jamais lui-même : le code vérifie les règles exactes, un modèle plus puissant juge la qualité floue, et une personne audite le juge.",
   evalSteps: [
-    ["Mesurer", "Le chercheur a été mesuré face à un juge IA plus puissant, sur les mêmes vrais articles, avec les étiquettes à l'aveugle des personnes comme mesure finale. Il ne ratait rien, mais levait trop de fausses alertes."],
+    ["Mesurer", "Le chercheur a été mesuré face à un juge IA plus puissant, sur les mêmes vrais articles, dont j'ai accepté les étiquettes comme référence : un accord avec ce juge, pas une exactitude face à des étiquettes humaines. Il ne ratait rien, mais levait trop de fausses alertes."],
     ["Lire les échecs", "Les fausses alertes suivaient un motif : des annonces de régulateurs et des actualités de fournisseurs lues comme un besoin d'acheteur."],
     ["Changer une seule chose", "Une règle dans le prompt du chercheur : l'annonce d'un régulateur ou d'un fournisseur n'est une piste que si un acheteur nommé a un besoin."],
     ["Comparer, article par article", "La règle a supprimé des fausses alertes, mais elle a aussi fait perdre de vraies pistes, dont une déjà validée par une personne. En moyenne, elle ressemblait à un nettoyage ; article par article, elle aurait coûté de vraies affaires. Non retenue : la boucle l'a arrêtée avant sa mise en service."],
@@ -284,7 +284,7 @@ const ar: KashafExtras = {
       "الإعدادات لا تُظهر إلا \"متصل: نعم أو لا\". والواجهة لا تلمس أي مفتاح أبداً.",
     ]],
     ["الأدوات التي تنفّذ", [
-      "Odoo CRM عبر XML-RPC، من خلال مستخدم مخصص بأقل الصلاحيات لا يستطيع إلا القراءة والإنشاء، وقائمة مسموح بها في الكود: قفلان.",
+      "Odoo CRM عبر XML-RPC، من خلال مستخدم مخصص بأقل الصلاحيات لا يستطيع إلا القراءة والإنشاء، وقائمة مسموح بها في الكود: قفلان. ويحتاج Odoo 18 أيضاً إلى صلاحية التعديل لإنشاء جهة اتصال؛ ولا تُضاف هذه الصلاحية إلا إذا اختارها العميل.",
       "التواصل بالبريد الإلكتروني عبر SMTP، وعلى LinkedIn عبر webhook أداة التواصل من خلال Kong. وتُقرأ الردود من صندوق بريد التواصل.",
       "تُملأ الحقول لكل شخص قبل الإرسال مباشرة. والرسالة التي ما زال فيها حقل تُرفض.",
     ]],
@@ -312,7 +312,7 @@ const ar: KashafExtras = {
   evalIntro:
     "قبل إعادة التصميم، كان Kashaf يجد الفرص، وكانت جودته مبنية على التقييم. وما زالت هذه الحلقة قائمة بالنسبة للباحث: كل تغيير يُقاس مقابل سابقه، مقالاً بمقال. الوكيل لا يقيّم نفسه أبداً: الكود يفحص القواعد الدقيقة، ونموذج أقوى يحكم على الجودة غير المحددة، وإنسان يراجع الحكم.",
   evalSteps: [
-    ["القياس", "قيس الباحث مقابل حكم ذكاء اصطناعي أقوى على المقالات الحقيقية نفسها، مع تصنيفات البشر العمياء كمقياس نهائي. لم يفوّته شيء، لكنه أطلق إنذارات كاذبة كثيرة."],
+    ["القياس", "قيس الباحث مقابل حكم ذكاء اصطناعي أقوى على المقالات الحقيقية نفسها، قبلتُ تصنيفاته كمرجع: أي توافق مع هذا الحكم، لا دقة مقابل تصنيفات بشرية. لم يفوّته شيء، لكنه أطلق إنذارات كاذبة كثيرة."],
     ["قراءة الأخطاء", "الإنذارات الكاذبة كان لها نمط: إعلانات جهات تنظيمية وأخبار موردين قُرئت كحاجة لدى مشترٍ."],
     ["تغيير شيء واحد", "قاعدة واحدة في أمر الباحث: إعلان جهة تنظيمية أو مورد لا يكون فرصة إلا إذا كانت لدى مشترٍ مسمّى حاجة."],
     ["المقارنة مقالاً بمقال", "أزالت القاعدة بعض الإنذارات الكاذبة، لكنها أسقطت أيضاً فرصاً حقيقية، إحداها وافق عليها إنسان بالفعل. في المتوسط بدت كتنظيف؛ ومقالاً بمقال كانت ستكلّف صفقات حقيقية. لم تُعتمد: أوقفتها الحلقة قبل إطلاقها."],
