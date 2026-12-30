@@ -1,0 +1,1220 @@
+{
+ "sentinelhub": {
+  "en": {
+   "tagline": "A security scanning platform that runs code, repository and cloud checks, then lets you discuss the findings with an AI assistant.",
+   "summary": [
+    "Security scan results are often long lists that are hard to act on. SentinelHub was built to turn those results into clear risk levels and concrete next steps.",
+    "A pipeline orchestrator runs the scanners, sends the results to an AI analysis step, stores everything in MongoDB Atlas and opens a conversation about the findings. You can then ask questions in plain language and get remediation guidance."
+   ],
+   "features": [
+    [
+     "Automated pipeline",
+     "One workflow goes from scanning to AI analysis, storage and a report ready for the dashboard."
+    ],
+    [
+     "Static code analysis",
+     "Semgrep, ESLint security rules and pattern matching look for vulnerabilities in source code."
+    ],
+    [
+     "Secret detection",
+     "TruffleHog and GitLeaks search code and Git history for exposed keys, tokens and credentials."
+    ],
+    [
+     "AWS S3 checks",
+     "Bucket encryption, versioning, logging, public access, ACLs and policies are reviewed."
+    ],
+    [
+     "Security chat",
+     "An assistant answers questions about a specific scan and suggests concrete fixes."
+    ],
+    [
+     "Compliance notes",
+     "Findings are related to GDPR, PCI-DSS and HIPAA implications."
+    ]
+   ],
+   "how": [
+    [
+     "Frontend",
+     [
+      "Next.js web interface",
+      "Dashboard for scan history and security metrics"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Express.js API gateway in front of all services",
+      "Pipeline orchestrator for code, S3 and GitHub scans"
+     ]
+    ],
+    [
+     "Security tools",
+     [
+      "Semgrep and ESLint security for static analysis",
+      "TruffleHog and GitLeaks for secrets"
+     ]
+    ],
+    [
+     "AI",
+     [
+      "HuggingFace Gemma for security analysis",
+      "OpenAI GPT for the conversational layer"
+     ]
+    ],
+    [
+     "Data",
+     [
+      "MongoDB Atlas stores scans, conversations and reports",
+      "Search and filtering over past scans"
+     ]
+    ]
+   ],
+   "highlights": [
+    "The chat service runs as a child process of the API gateway and restarts automatically if it fails.",
+    "The assistant is limited to security questions and answers with the context of the scan being discussed.",
+    "Each scan type (code, S3 bucket, GitHub repository) goes through the same pipeline entry point."
+   ]
+  },
+  "fr": {
+   "tagline": "Une plateforme d'analyse de sécurité qui contrôle le code, les dépôts et le cloud, puis permet d'échanger avec un assistant IA sur les résultats.",
+   "summary": [
+    "Les résultats d'analyse de sécurité sont souvent de longues listes difficiles à exploiter. SentinelHub a été conçu pour les transformer en niveaux de risque clairs et en actions concrètes.",
+    "Un orchestrateur lance les scanners, transmet les résultats à une étape d'analyse IA, enregistre le tout dans MongoDB Atlas et ouvre une conversation sur les résultats. On peut ensuite poser des questions en langage naturel et obtenir des conseils de correction."
+   ],
+   "features": [
+    [
+     "Pipeline automatisé",
+     "Un seul flux va de l'analyse à l'évaluation IA, au stockage et à un rapport prêt pour le tableau de bord."
+    ],
+    [
+     "Analyse statique du code",
+     "Semgrep, les règles de sécurité ESLint et la recherche de motifs détectent les vulnérabilités."
+    ],
+    [
+     "Détection de secrets",
+     "TruffleHog et GitLeaks cherchent des clés, jetons et identifiants exposés, y compris dans l'historique Git."
+    ],
+    [
+     "Contrôles AWS S3",
+     "Chiffrement, versionnage, journalisation, accès public, ACL et politiques des buckets sont vérifiés."
+    ],
+    [
+     "Chat de sécurité",
+     "Un assistant répond aux questions sur une analyse précise et propose des corrections concrètes."
+    ],
+    [
+     "Conformité",
+     "Les résultats sont mis en relation avec le RGPD, PCI-DSS et HIPAA."
+    ]
+   ],
+   "how": [
+    [
+     "Frontend",
+     [
+      "Interface web en Next.js",
+      "Tableau de bord de l'historique et des indicateurs de sécurité"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Passerelle API Express.js devant tous les services",
+      "Orchestrateur pour les analyses de code, S3 et GitHub"
+     ]
+    ],
+    [
+     "Outils de sécurité",
+     [
+      "Semgrep et ESLint security pour l'analyse statique",
+      "TruffleHog et GitLeaks pour les secrets"
+     ]
+    ],
+    [
+     "IA",
+     [
+      "HuggingFace Gemma pour l'analyse de sécurité",
+      "OpenAI GPT pour la partie conversationnelle"
+     ]
+    ],
+    [
+     "Données",
+     [
+      "MongoDB Atlas stocke analyses, conversations et rapports",
+      "Recherche et filtres sur les analyses passées"
+     ]
+    ]
+   ],
+   "highlights": [
+    "Le service de chat tourne comme processus enfant de la passerelle API et redémarre automatiquement en cas d'échec.",
+    "L'assistant se limite aux questions de sécurité et répond avec le contexte de l'analyse concernée.",
+    "Chaque type d'analyse (code, bucket S3, dépôt GitHub) passe par le même point d'entrée du pipeline."
+   ]
+  },
+  "ar": {
+   "tagline": "منصة لفحص الأمان تفحص الشيفرة والمستودعات والسحابة، ثم تتيح مناقشة النتائج مع مساعد ذكاء اصطناعي.",
+   "summary": [
+    "غالبا ما تكون نتائج الفحص الأمني قوائم طويلة يصعب التصرف بناء عليها. صُممت SentinelHub لتحويل هذه النتائج إلى مستويات خطر واضحة وخطوات عملية.",
+    "يشغّل منسق الخط الإجرائي أدوات الفحص، ويرسل النتائج إلى مرحلة تحليل بالذكاء الاصطناعي، ويحفظ كل شيء في MongoDB Atlas، ثم يفتح محادثة حول النتائج. يمكن بعدها طرح الأسئلة بلغة طبيعية والحصول على إرشادات للمعالجة."
+   ],
+   "features": [
+    [
+     "خط إجرائي مؤتمت",
+     "مسار واحد يبدأ بالفحص ثم التحليل بالذكاء الاصطناعي والتخزين وتقرير جاهز للوحة المتابعة."
+    ],
+    [
+     "تحليل ثابت للشيفرة",
+     "تبحث Semgrep وقواعد ESLint الأمنية ومطابقة الأنماط عن الثغرات في الشيفرة المصدرية."
+    ],
+    [
+     "كشف الأسرار",
+     "تبحث TruffleHog وGitLeaks عن المفاتيح والرموز وبيانات الاعتماد المكشوفة، بما في ذلك سجل Git."
+    ],
+    [
+     "فحص AWS S3",
+     "مراجعة التشفير وإدارة النسخ والسجلات والوصول العام وACL والسياسات في الحاويات."
+    ],
+    [
+     "محادثة أمنية",
+     "مساعد يجيب عن أسئلة تخص فحصا محددا ويقترح إصلاحات عملية."
+    ],
+    [
+     "ملاحظات الامتثال",
+     "ربط النتائج بمتطلبات GDPR وPCI-DSS وHIPAA."
+    ]
+   ],
+   "how": [
+    [
+     "الواجهة الأمامية",
+     [
+      "واجهة ويب مبنية بـ Next.js",
+      "لوحة متابعة لسجل الفحوصات ومؤشرات الأمان"
+     ]
+    ],
+    [
+     "الواجهة الخلفية",
+     [
+      "بوابة API بـ Express.js أمام جميع الخدمات",
+      "منسق لفحوصات الشيفرة وS3 وGitHub"
+     ]
+    ],
+    [
+     "أدوات الأمان",
+     [
+      "Semgrep وESLint security للتحليل الثابت",
+      "TruffleHog وGitLeaks لكشف الأسرار"
+     ]
+    ],
+    [
+     "الذكاء الاصطناعي",
+     [
+      "HuggingFace Gemma لتحليل الأمان",
+      "OpenAI GPT للجانب الحواري"
+     ]
+    ],
+    [
+     "البيانات",
+     [
+      "MongoDB Atlas يخزن الفحوصات والمحادثات والتقارير",
+      "بحث وتصفية في الفحوصات السابقة"
+     ]
+    ]
+   ],
+   "highlights": [
+    "تعمل خدمة المحادثة كعملية فرعية لبوابة API وتُعاد تشغيلها تلقائيا عند تعطلها.",
+    "يقتصر المساعد على الأسئلة الأمنية ويجيب في سياق الفحص الذي تجري مناقشته.",
+    "كل أنواع الفحص (الشيفرة، حاوية S3، مستودع GitHub) تمر عبر نقطة الدخول نفسها في الخط الإجرائي."
+   ]
+  }
+ },
+ "taskify": {
+  "en": {
+   "tagline": "A task and project management platform built on the MERN stack, with AI features powered by Gemini.",
+   "summary": [
+    "Teams often split their work between separate tools for tasks, workload and communication. Taskify brings workflow management, resource allocation and collaboration into one interface.",
+    "Users manage tasks and projects, follow team capacity on a dashboard, track performance through analytics and communicate in context. Gemini supports task prioritization and workflow suggestions."
+   ],
+   "features": [
+    [
+     "Task management",
+     "AI-assisted task prioritization and workflow optimization."
+    ],
+    [
+     "Resource allocation",
+     "A dashboard follows team capacity and workload balance in real time."
+    ],
+    [
+     "Analytics",
+     "Metrics and performance tracking with customizable dashboards."
+    ],
+    [
+     "Collaboration",
+     "Built-in communication channels with context-aware notifications."
+    ],
+    [
+     "Access control",
+     "Role-based access with JWT authentication."
+    ]
+   ],
+   "how": [
+    [
+     "Frontend",
+     [
+      "React with Hooks, Context API and Redux",
+      "Material UI components and Chart.js charts"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Node.js with Express and MongoDB",
+      "JWT authentication and Gemini API integration"
+     ]
+    ],
+    [
+     "Real time",
+     [
+      "Socket.io on client and server for live updates"
+     ]
+    ],
+    [
+     "DevOps",
+     [
+      "Docker containers and a GitHub Actions CI/CD pipeline",
+      "Jest tests and Swagger API documentation"
+     ]
+    ]
+   ],
+   "highlights": [
+    "Socket.io provides two-way communication, so updates reach the interface without a page refresh.",
+    "The REST API follows the OpenAPI specification and is documented with Swagger UI.",
+    "The work was delivered in Agile sprints, from authentication and tasks to collaboration and analytics."
+   ]
+  },
+  "fr": {
+   "tagline": "Une plateforme de gestion de tâches et de projets basée sur la stack MERN, avec des fonctions IA reposant sur Gemini.",
+   "summary": [
+    "Les équipes répartissent souvent leur travail entre plusieurs outils pour les tâches, la charge et la communication. Taskify réunit gestion du flux de travail, allocation des ressources et collaboration dans une seule interface.",
+    "Les utilisateurs gèrent tâches et projets, suivent la capacité de l'équipe sur un tableau de bord, mesurent la performance et échangent dans le contexte. Gemini aide à prioriser les tâches et à organiser le flux de travail."
+   ],
+   "features": [
+    [
+     "Gestion des tâches",
+     "Priorisation des tâches et optimisation du flux de travail assistées par l'IA."
+    ],
+    [
+     "Allocation des ressources",
+     "Un tableau de bord suit en temps réel la capacité et la charge de l'équipe."
+    ],
+    [
+     "Analytique",
+     "Indicateurs et suivi de performance avec des tableaux de bord personnalisables."
+    ],
+    [
+     "Collaboration",
+     "Canaux de communication intégrés et notifications liées au contexte."
+    ],
+    [
+     "Contrôle d'accès",
+     "Accès par rôles avec authentification JWT."
+    ]
+   ],
+   "how": [
+    [
+     "Frontend",
+     [
+      "React avec Hooks, Context API et Redux",
+      "Composants Material UI et graphiques Chart.js"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Node.js avec Express et MongoDB",
+      "Authentification JWT et intégration de l'API Gemini"
+     ]
+    ],
+    [
+     "Temps réel",
+     [
+      "Socket.io côté client et serveur pour les mises à jour en direct"
+     ]
+    ],
+    [
+     "DevOps",
+     [
+      "Conteneurs Docker et pipeline CI/CD GitHub Actions",
+      "Tests Jest et documentation API Swagger"
+     ]
+    ]
+   ],
+   "highlights": [
+    "Socket.io assure une communication bidirectionnelle : les mises à jour arrivent sans recharger la page.",
+    "L'API REST suit la spécification OpenAPI et est documentée avec Swagger UI.",
+    "Le travail a été livré en sprints Agile, de l'authentification et des tâches jusqu'à la collaboration et l'analytique."
+   ]
+  },
+  "ar": {
+   "tagline": "منصة لإدارة المهام والمشاريع مبنية على حزمة MERN، مع ميزات ذكاء اصطناعي تعتمد على Gemini.",
+   "summary": [
+    "كثيرا ما تتوزع أعمال الفرق بين أدوات منفصلة للمهام وعبء العمل والتواصل. تجمع Taskify إدارة سير العمل وتوزيع الموارد والتعاون في واجهة واحدة.",
+    "يدير المستخدمون المهام والمشاريع، ويتابعون قدرة الفريق عبر لوحة متابعة، ويقيسون الأداء، ويتواصلون في سياق العمل. يساعد Gemini في ترتيب أولويات المهام وتنظيم سير العمل."
+   ],
+   "features": [
+    [
+     "إدارة المهام",
+     "ترتيب أولويات المهام وتحسين سير العمل بمساعدة الذكاء الاصطناعي."
+    ],
+    [
+     "توزيع الموارد",
+     "لوحة متابعة تعرض قدرة الفريق وتوازن عبء العمل في الوقت الفعلي."
+    ],
+    [
+     "التحليلات",
+     "مؤشرات ومتابعة للأداء مع لوحات قابلة للتخصيص."
+    ],
+    [
+     "التعاون",
+     "قنوات تواصل مدمجة وإشعارات مرتبطة بالسياق."
+    ],
+    [
+     "التحكم في الوصول",
+     "صلاحيات حسب الدور مع مصادقة JWT."
+    ]
+   ],
+   "how": [
+    [
+     "الواجهة الأمامية",
+     [
+      "React مع Hooks وContext API وRedux",
+      "مكونات Material UI ورسوم Chart.js"
+     ]
+    ],
+    [
+     "الواجهة الخلفية",
+     [
+      "Node.js مع Express وMongoDB",
+      "مصادقة JWT وتكامل مع Gemini API"
+     ]
+    ],
+    [
+     "الوقت الفعلي",
+     [
+      "Socket.io في العميل والخادم للتحديثات المباشرة"
+     ]
+    ],
+    [
+     "DevOps",
+     [
+      "حاويات Docker وخط CI/CD عبر GitHub Actions",
+      "اختبارات Jest وتوثيق API عبر Swagger"
+     ]
+    ]
+   ],
+   "highlights": [
+    "يوفر Socket.io اتصالا ثنائي الاتجاه، فتصل التحديثات إلى الواجهة دون إعادة تحميل الصفحة.",
+    "تتبع واجهة REST مواصفات OpenAPI وهي موثقة عبر Swagger UI.",
+    "أُنجز العمل على مراحل Agile، من المصادقة والمهام إلى التعاون والتحليلات."
+   ]
+  }
+ },
+ "pentaart": {
+  "en": {
+   "tagline": "A generative art platform that combines AI image generation with algorithmic art.",
+   "summary": [
+    "Most image tools offer either AI prompts or procedural patterns, not both. PentaArt was designed to bring the two together in one place, with a focus on art rather than engagement metrics.",
+    "The platform is organized into five modules: profiles, a generation engine, galleries, a curated discovery hub and analytics. The Django REST backend defines the models, authentication and API for each module."
+   ],
+   "features": [
+    [
+     "AI generation",
+     "Text-to-image through Gemini 2.5 Flash Image or GPT-4o."
+    ],
+    [
+     "Algorithmic art",
+     "Fractals, flow fields, geometric patterns and L-systems."
+    ],
+    [
+     "Hybrid mode",
+     "An AI prompt combined with a procedural overlay."
+    ],
+    [
+     "Galleries and collections",
+     "Private or public artworks, theme collections, tags, search and filters."
+    ],
+    [
+     "Curated discovery",
+     "A public gallery with likes and similar artists, without becoming a social network."
+    ]
+   ],
+   "how": [
+    [
+     "Backend",
+     [
+      "Django with Django REST Framework",
+      "JWT authentication and one app per module"
+     ]
+    ],
+    [
+     "Generation",
+     [
+      "Celery workers with Redis for asynchronous jobs",
+      "Pillow and Cairo for image and vector rendering"
+     ]
+    ],
+    [
+     "AI providers",
+     [
+      "Google Generative AI SDK for Gemini",
+      "OpenAI SDK for GPT-4o"
+     ]
+    ],
+    [
+     "Data",
+     [
+      "PostgreSQL, with SQLite for development",
+      "Artwork, Collection and Tag models"
+     ]
+    ],
+    [
+     "Infrastructure",
+     [
+      "Gunicorn behind an Nginx reverse proxy",
+      "Next.js frontend as a separate app"
+     ]
+    ]
+   ],
+   "highlights": [
+    "One artworks endpoint handles all three generation types through a single generation_type field.",
+    "Generation runs as a background task with a status endpoint, so requests return immediately.",
+    "Each AI provider lives in its own module, which keeps providers easy to swap or add."
+   ]
+  },
+  "fr": {
+   "tagline": "Une plateforme d'art génératif qui associe génération d'images par IA et art algorithmique.",
+   "summary": [
+    "La plupart des outils d'image proposent soit des prompts IA, soit des motifs procéduraux, rarement les deux. PentaArt a été conçu pour les réunir, en mettant l'accent sur l'art plutôt que sur les indicateurs d'engagement.",
+    "La plateforme est organisée en cinq modules : profils, moteur de génération, galeries, espace de découverte et analytique. Le backend Django REST définit les modèles, l'authentification et l'API de chaque module."
+   ],
+   "features": [
+    [
+     "Génération IA",
+     "Texte vers image avec Gemini 2.5 Flash Image ou GPT-4o."
+    ],
+    [
+     "Art algorithmique",
+     "Fractales, champs de flux, motifs géométriques et L-systèmes."
+    ],
+    [
+     "Mode hybride",
+     "Un prompt IA combiné à une surcouche procédurale."
+    ],
+    [
+     "Galeries et collections",
+     "Œuvres privées ou publiques, collections thématiques, tags, recherche et filtres."
+    ],
+    [
+     "Découverte",
+     "Une galerie publique avec likes et artistes similaires, sans devenir un réseau social."
+    ]
+   ],
+   "how": [
+    [
+     "Backend",
+     [
+      "Django avec Django REST Framework",
+      "Authentification JWT et une application par module"
+     ]
+    ],
+    [
+     "Génération",
+     [
+      "Workers Celery avec Redis pour les tâches asynchrones",
+      "Pillow et Cairo pour le rendu d'images et de vecteurs"
+     ]
+    ],
+    [
+     "Fournisseurs IA",
+     [
+      "SDK Google Generative AI pour Gemini",
+      "SDK OpenAI pour GPT-4o"
+     ]
+    ],
+    [
+     "Données",
+     [
+      "PostgreSQL, avec SQLite en développement",
+      "Modèles Artwork, Collection et Tag"
+     ]
+    ],
+    [
+     "Infrastructure",
+     [
+      "Gunicorn derrière un reverse proxy Nginx",
+      "Frontend Next.js dans une application séparée"
+     ]
+    ]
+   ],
+   "highlights": [
+    "Un seul endpoint gère les trois types de génération grâce au champ generation_type.",
+    "La génération s'exécute en tâche de fond avec un endpoint de statut : la requête répond tout de suite.",
+    "Chaque fournisseur IA a son propre module, ce qui facilite l'ajout ou le remplacement d'un fournisseur."
+   ]
+  },
+  "ar": {
+   "tagline": "منصة للفن التوليدي تجمع بين توليد الصور بالذكاء الاصطناعي والفن الخوارزمي.",
+   "summary": [
+    "تقدم معظم أدوات الصور إما أوامر نصية للذكاء الاصطناعي أو أنماطا إجرائية، ونادرا ما تجمع بينهما. صُممت PentaArt لتجمعهما في مكان واحد، مع التركيز على الفن بدلا من مؤشرات التفاعل.",
+    "تنقسم المنصة إلى خمس وحدات: الملفات الشخصية، ومحرك التوليد، والمعارض، ومساحة الاكتشاف، والتحليلات. تحدد الواجهة الخلفية المبنية بـ Django REST النماذج والمصادقة وواجهة API لكل وحدة."
+   ],
+   "features": [
+    [
+     "التوليد بالذكاء الاصطناعي",
+     "تحويل النص إلى صورة عبر Gemini 2.5 Flash Image أو GPT-4o."
+    ],
+    [
+     "الفن الخوارزمي",
+     "الكسوريات وحقول التدفق والأنماط الهندسية وL-systems."
+    ],
+    [
+     "الوضع الهجين",
+     "أمر نصي للذكاء الاصطناعي مع طبقة إجرائية فوقه."
+    ],
+    [
+     "المعارض والمجموعات",
+     "أعمال خاصة أو عامة، ومجموعات حسب الموضوع، ووسوم وبحث وتصفية."
+    ],
+    [
+     "الاكتشاف",
+     "معرض عام مع إعجابات وفنانين متشابهين، دون أن يصبح شبكة اجتماعية."
+    ]
+   ],
+   "how": [
+    [
+     "الواجهة الخلفية",
+     [
+      "Django مع Django REST Framework",
+      "مصادقة JWT وتطبيق مستقل لكل وحدة"
+     ]
+    ],
+    [
+     "التوليد",
+     [
+      "عمّال Celery مع Redis للمهام غير المتزامنة",
+      "Pillow وCairo لرسم الصور والرسوم المتجهة"
+     ]
+    ],
+    [
+     "مزودو الذكاء الاصطناعي",
+     [
+      "Google Generative AI SDK لـ Gemini",
+      "OpenAI SDK لـ GPT-4o"
+     ]
+    ],
+    [
+     "البيانات",
+     [
+      "PostgreSQL، مع SQLite أثناء التطوير",
+      "نماذج Artwork وCollection وTag"
+     ]
+    ],
+    [
+     "البنية التحتية",
+     [
+      "Gunicorn خلف وكيل عكسي Nginx",
+      "واجهة Next.js كتطبيق منفصل"
+     ]
+    ]
+   ],
+   "highlights": [
+    "نقطة نهاية واحدة للأعمال تعالج أنواع التوليد الثلاثة عبر الحقل generation_type.",
+    "يجري التوليد كمهمة في الخلفية مع نقطة نهاية للحالة، فيعود الطلب فورا.",
+    "لكل مزود ذكاء اصطناعي وحدة خاصة به، مما يسهل إضافة مزود أو استبداله."
+   ]
+  }
+ },
+ "brando": {
+  "en": {
+   "tagline": "A full-stack platform that combines a 3D T-shirt designer, a survey system and AI social media automation.",
+   "summary": [
+    "Brand work touches product design, customer feedback and social media at the same time. BranDo 2.0 brings these three needs into one application.",
+    "Users design T-shirts in a live 3D view, create and analyze surveys, and run AI-assisted Instagram automation from a dashboard. Each part has its own backend, connected to a shared React frontend."
+   ],
+   "features": [
+    [
+     "3D T-shirt designer",
+     "Real-time 3D preview with color changes, logo upload and positioning, and export."
+    ],
+    [
+     "Survey management",
+     "Dynamic surveys with several question types, response collection and public sharing."
+    ],
+    [
+     "Survey analytics",
+     "A dashboard summarizes the responses collected."
+    ],
+    [
+     "AI content",
+     "Posts are generated with the Gemini API through Google Generative AI."
+    ],
+    [
+     "Social automation",
+     "Scheduled Instagram posting and engagement, with live status monitoring."
+    ],
+    [
+     "Multi-account support",
+     "Several social accounts managed with their own settings."
+    ]
+   ],
+   "how": [
+    [
+     "Frontend",
+     [
+      "React with Vite, React Router and Axios",
+      "Three.js and React Three Fiber for 3D, Tailwind CSS, DaisyUI and Framer Motion"
+     ]
+    ],
+    [
+     "Survey backend",
+     [
+      "Laravel REST API with Sanctum authentication",
+      "MySQL with migrations and image uploads"
+     ]
+    ],
+    [
+     "Social backend",
+     [
+      "Node.js and Express with MongoDB and Mongoose",
+      "Puppeteer browser automation and the Instagram Private API"
+     ]
+    ],
+    [
+     "AI",
+     [
+      "Integration of the open-source Riona AI Agent",
+      "Google Generative AI for content creation"
+     ]
+    ]
+   ],
+   "highlights": [
+    "The 3D customizer renders the T-shirt in the browser and updates it as the user edits.",
+    "Two separate backends (Laravel and Node.js) serve one frontend, each with its own database.",
+    "The social module integrates and adapts an existing open-source agent instead of rebuilding one."
+   ]
+  },
+  "fr": {
+   "tagline": "Une plateforme full stack qui réunit un configurateur de T-shirt en 3D, un système d'enquêtes et l'automatisation des réseaux sociaux par IA.",
+   "summary": [
+    "Le travail sur une marque touche à la fois le design produit, les retours clients et les réseaux sociaux. BranDo 2.0 réunit ces trois besoins dans une seule application.",
+    "Les utilisateurs conçoivent des T-shirts dans une vue 3D en direct, créent et analysent des enquêtes et pilotent une automatisation Instagram assistée par IA. Chaque partie a son propre backend, relié à un frontend React commun."
+   ],
+   "features": [
+    [
+     "Configurateur 3D",
+     "Aperçu 3D en temps réel avec couleurs, import et placement de logo, puis export."
+    ],
+    [
+     "Gestion d'enquêtes",
+     "Enquêtes dynamiques avec plusieurs types de questions, collecte des réponses et partage public."
+    ],
+    [
+     "Analyse des enquêtes",
+     "Un tableau de bord synthétise les réponses collectées."
+    ],
+    [
+     "Contenu IA",
+     "Les publications sont générées avec l'API Gemini via Google Generative AI."
+    ],
+    [
+     "Automatisation sociale",
+     "Publication Instagram planifiée et interactions, avec suivi du statut en direct."
+    ],
+    [
+     "Multi-comptes",
+     "Plusieurs comptes sociaux gérés, chacun avec ses réglages."
+    ]
+   ],
+   "how": [
+    [
+     "Frontend",
+     [
+      "React avec Vite, React Router et Axios",
+      "Three.js et React Three Fiber pour la 3D, Tailwind CSS, DaisyUI et Framer Motion"
+     ]
+    ],
+    [
+     "Backend enquêtes",
+     [
+      "API REST Laravel avec authentification Sanctum",
+      "MySQL avec migrations et import d'images"
+     ]
+    ],
+    [
+     "Backend social",
+     [
+      "Node.js et Express avec MongoDB et Mongoose",
+      "Automatisation du navigateur avec Puppeteer et Instagram Private API"
+     ]
+    ],
+    [
+     "IA",
+     [
+      "Intégration de l'agent open source Riona AI Agent",
+      "Google Generative AI pour la création de contenu"
+     ]
+    ]
+   ],
+   "highlights": [
+    "Le configurateur affiche le T-shirt en 3D dans le navigateur et le met à jour à chaque modification.",
+    "Deux backends distincts (Laravel et Node.js) servent un seul frontend, chacun avec sa base de données.",
+    "Le module social intègre et adapte un agent open source existant au lieu d'en reconstruire un."
+   ]
+  },
+  "ar": {
+   "tagline": "منصة متكاملة تجمع بين مصمم قمصان ثلاثي الأبعاد ونظام استبيانات وأتمتة وسائل التواصل الاجتماعي بالذكاء الاصطناعي.",
+   "summary": [
+    "يشمل العمل على العلامة التجارية تصميم المنتج وآراء العملاء ووسائل التواصل في آن واحد. تجمع BranDo 2.0 هذه الاحتياجات الثلاثة في تطبيق واحد.",
+    "يصمم المستخدمون القمصان في عرض ثلاثي الأبعاد مباشر، وينشئون الاستبيانات ويحللونها، ويديرون أتمتة Instagram بمساعدة الذكاء الاصطناعي. لكل جزء واجهة خلفية خاصة به مرتبطة بواجهة React مشتركة."
+   ],
+   "features": [
+    [
+     "مصمم ثلاثي الأبعاد",
+     "معاينة ثلاثية الأبعاد فورية مع تغيير الألوان ورفع الشعار وتحديد موضعه ثم التصدير."
+    ],
+    [
+     "إدارة الاستبيانات",
+     "استبيانات ديناميكية بأنواع أسئلة متعددة، وجمع الردود، ومشاركة عامة."
+    ],
+    [
+     "تحليل الاستبيانات",
+     "لوحة متابعة تلخص الردود المجمعة."
+    ],
+    [
+     "محتوى بالذكاء الاصطناعي",
+     "توليد المنشورات عبر Gemini API من خلال Google Generative AI."
+    ],
+    [
+     "أتمتة التواصل الاجتماعي",
+     "نشر مجدول على Instagram وتفاعل تلقائي مع متابعة الحالة مباشرة."
+    ],
+    [
+     "تعدد الحسابات",
+     "إدارة عدة حسابات اجتماعية لكل منها إعداداته."
+    ]
+   ],
+   "how": [
+    [
+     "الواجهة الأمامية",
+     [
+      "React مع Vite وReact Router وAxios",
+      "Three.js وReact Three Fiber للرسوم ثلاثية الأبعاد، وTailwind CSS وDaisyUI وFramer Motion"
+     ]
+    ],
+    [
+     "خلفية الاستبيانات",
+     [
+      "واجهة REST بـ Laravel مع مصادقة Sanctum",
+      "MySQL مع ملفات الترحيل ورفع الصور"
+     ]
+    ],
+    [
+     "خلفية التواصل الاجتماعي",
+     [
+      "Node.js وExpress مع MongoDB وMongoose",
+      "أتمتة المتصفح بـ Puppeteer وInstagram Private API"
+     ]
+    ],
+    [
+     "الذكاء الاصطناعي",
+     [
+      "دمج الوكيل مفتوح المصدر Riona AI Agent",
+      "Google Generative AI لإنشاء المحتوى"
+     ]
+    ]
+   ],
+   "highlights": [
+    "يعرض المصمم القميص بشكل ثلاثي الأبعاد داخل المتصفح ويحدّثه مع كل تعديل.",
+    "واجهتان خلفيتان منفصلتان (Laravel وNode.js) تخدمان واجهة أمامية واحدة، ولكل منهما قاعدة بياناتها.",
+    "تدمج وحدة التواصل الاجتماعي وكيلا مفتوح المصدر قائما وتكيّفه بدلا من بنائه من الصفر."
+   ]
+  }
+ },
+ "ecolink": {
+  "en": {
+   "tagline": "A sustainable living platform with an AI coach, carbon tracking and waste management, built on semantic web technology.",
+   "summary": [
+    "Sustainability data is spread across many concepts that relate to each other. EcoLink stores that knowledge as an ontology so it can be queried by meaning, not only by keyword.",
+    "Users chat with EcoCoach, calculate their carbon footprint, follow waste data and track progress on a dashboard. Questions in natural language are converted into SPARQL queries over the knowledge graph."
+   ],
+   "features": [
+    [
+     "EcoCoach chat",
+     "An AI assistant with context memory, powered by Llama 3.3 70B on Groq."
+    ],
+    [
+     "Carbon footprint calculator",
+     "Estimates your footprint and gives personalized recommendations."
+    ],
+    [
+     "Waste management",
+     "A waste module backed by real-time data from the knowledge graph."
+    ],
+    [
+     "Sustainability dashboard",
+     "Progress tracking across your sustainability actions."
+    ],
+    [
+     "Natural language queries",
+     "Plain questions are translated into SPARQL."
+    ],
+    [
+     "Dark mode",
+     "The interface supports light and dark themes."
+    ]
+   ],
+   "how": [
+    [
+     "Frontend",
+     [
+      "Next.js with React components",
+      "Shadcn UI on Radix, Recharts and the Vercel AI SDK for Groq"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Python FastAPI with automatic API documentation",
+      "rdflib and SPARQLWrapper to query the graph"
+     ]
+    ],
+    [
+     "Knowledge graph",
+     [
+      "Apache Jena Fuseki with a persistent TDB2 dataset",
+      "Ontologies in RDF, OWL and Turtle"
+     ]
+    ],
+    [
+     "AI",
+     [
+      "Groq running Llama 3.3 70B",
+      "Natural language to SPARQL conversion"
+     ]
+    ]
+   ],
+   "highlights": [
+    "Data lives in an RDF triple store, so relations between concepts are part of the data model.",
+    "The language model writes SPARQL, which turns a chat question into a structured graph query.",
+    "The ontology files are kept in their own branch, separate from the application code."
+   ]
+  },
+  "fr": {
+   "tagline": "Une plateforme pour une vie durable avec un coach IA, le suivi carbone et la gestion des déchets, basée sur le web sémantique.",
+   "summary": [
+    "Les données de durabilité reposent sur de nombreux concepts liés entre eux. EcoLink stocke ces connaissances sous forme d'ontologie afin de les interroger par le sens, pas seulement par mots-clés.",
+    "Les utilisateurs échangent avec EcoCoach, calculent leur empreinte carbone, consultent les données sur les déchets et suivent leurs progrès. Les questions en langage naturel sont converties en requêtes SPARQL sur le graphe de connaissances."
+   ],
+   "features": [
+    [
+     "Chat EcoCoach",
+     "Un assistant IA avec mémoire du contexte, basé sur Llama 3.3 70B via Groq."
+    ],
+    [
+     "Calculateur d'empreinte carbone",
+     "Estime l'empreinte et propose des recommandations personnalisées."
+    ],
+    [
+     "Gestion des déchets",
+     "Un module déchets alimenté en temps réel par le graphe de connaissances."
+    ],
+    [
+     "Tableau de bord",
+     "Suivi des progrès sur les actions de durabilité."
+    ],
+    [
+     "Requêtes en langage naturel",
+     "Les questions simples sont traduites en SPARQL."
+    ],
+    [
+     "Mode sombre",
+     "L'interface propose un thème clair et un thème sombre."
+    ]
+   ],
+   "how": [
+    [
+     "Frontend",
+     [
+      "Next.js avec des composants React",
+      "Shadcn UI sur Radix, Recharts et le Vercel AI SDK pour Groq"
+     ]
+    ],
+    [
+     "Backend",
+     [
+      "Python FastAPI avec documentation API automatique",
+      "rdflib et SPARQLWrapper pour interroger le graphe"
+     ]
+    ],
+    [
+     "Graphe de connaissances",
+     [
+      "Apache Jena Fuseki avec un dataset TDB2 persistant",
+      "Ontologies en RDF, OWL et Turtle"
+     ]
+    ],
+    [
+     "IA",
+     [
+      "Groq avec Llama 3.3 70B",
+      "Conversion du langage naturel en SPARQL"
+     ]
+    ]
+   ],
+   "highlights": [
+    "Les données sont stockées dans un triple store RDF : les relations entre concepts font partie du modèle.",
+    "Le modèle de langage écrit du SPARQL, ce qui transforme une question en requête structurée sur le graphe.",
+    "Les fichiers d'ontologie sont gardés dans une branche dédiée, séparés du code de l'application."
+   ]
+  },
+  "ar": {
+   "tagline": "منصة للعيش المستدام تضم مدربا بالذكاء الاصطناعي وتتبعا للكربون وإدارة للنفايات، مبنية على تقنيات الويب الدلالي.",
+   "summary": [
+    "تتوزع بيانات الاستدامة على مفاهيم كثيرة مترابطة. تحفظ EcoLink هذه المعرفة في صورة أنطولوجيا حتى يمكن الاستعلام عنها بالمعنى وليس بالكلمات المفتاحية فقط.",
+    "يتحاور المستخدمون مع EcoCoach، ويحسبون بصمتهم الكربونية، ويطلعون على بيانات النفايات، ويتابعون تقدمهم. تتحول الأسئلة المكتوبة بلغة طبيعية إلى استعلامات SPARQL على الرسم المعرفي."
+   ],
+   "features": [
+    [
+     "محادثة EcoCoach",
+     "مساعد ذكاء اصطناعي يتذكر سياق المحادثة، يعمل بنموذج Llama 3.3 70B عبر Groq."
+    ],
+    [
+     "حاسبة البصمة الكربونية",
+     "تقدّر البصمة وتقدم توصيات مخصصة."
+    ],
+    [
+     "إدارة النفايات",
+     "وحدة للنفايات تعتمد على بيانات فورية من الرسم المعرفي."
+    ],
+    [
+     "لوحة الاستدامة",
+     "متابعة التقدم في إجراءات الاستدامة."
+    ],
+    [
+     "استعلامات بلغة طبيعية",
+     "تُترجم الأسئلة البسيطة إلى SPARQL."
+    ],
+    [
+     "الوضع الداكن",
+     "تدعم الواجهة السمة الفاتحة والداكنة."
+    ]
+   ],
+   "how": [
+    [
+     "الواجهة الأمامية",
+     [
+      "Next.js مع مكونات React",
+      "Shadcn UI فوق Radix وRecharts وVercel AI SDK لـ Groq"
+     ]
+    ],
+    [
+     "الواجهة الخلفية",
+     [
+      "Python FastAPI مع توثيق تلقائي للواجهة",
+      "rdflib وSPARQLWrapper للاستعلام عن الرسم"
+     ]
+    ],
+    [
+     "الرسم المعرفي",
+     [
+      "Apache Jena Fuseki مع مجموعة بيانات TDB2 دائمة",
+      "أنطولوجيات بصيغ RDF وOWL وTurtle"
+     ]
+    ],
+    [
+     "الذكاء الاصطناعي",
+     [
+      "Groq مع Llama 3.3 70B",
+      "تحويل اللغة الطبيعية إلى SPARQL"
+     ]
+    ]
+   ],
+   "highlights": [
+    "تُخزن البيانات في مخزن ثلاثيات RDF، فتصبح العلاقات بين المفاهيم جزءا من نموذج البيانات.",
+    "يكتب النموذج اللغوي استعلامات SPARQL، فيتحول سؤال المحادثة إلى استعلام منظم على الرسم.",
+    "تُحفظ ملفات الأنطولوجيا في فرع مستقل عن شيفرة التطبيق."
+   ]
+  }
+ },
+ "waste2product": {
+  "en": {
+   "tagline": "A Laravel platform for waste exchange, recycling projects and environmental events in Tunisia.",
+   "summary": [
+    "Reusable waste often ends up discarded because people who have it and people who could use it never meet. Waste2Product connects them and builds a community around recycling.",
+    "Users declare waste items, reserve what others offer, follow step-by-step DIY projects and join workshops or collection drives. Administrators manage the content from a separate back office."
+   ],
+   "features": [
+    [
+     "Waste declaration",
+     "Items with photos, categories, Tunisian locations and a status from available to collected."
+    ],
+    [
+     "Reservations",
+     "Users reserve available waste and manage their own items from a personal dashboard."
+    ],
+    [
+     "DIY projects",
+     "Step-by-step guides with difficulty, estimated time, materials and tools per step."
+    ],
+    [
+     "Events and workshops",
+     "Registration, capacity limits, attendance tracking, ratings and CSV export of participants."
+    ],
+    [
+     "Admin back office",
+     "Separate admin routes to manage waste, projects, events and participants."
+    ]
+   ],
+   "how": [
+    [
+     "Backend",
+     [
+      "Laravel with Eloquent ORM and built-in authentication",
+      "User and admin roles"
+     ]
+    ],
+    [
+     "Frontend",
+     [
+      "Blade templates",
+      "Separate user and admin views"
+     ]
+    ],
+    [
+     "Data",
+     [
+      "MySQL, with SQLite for development",
+      "Shared categories across waste and projects"
+     ]
+    ]
+   ],
+   "highlights": [
+    "Category detection from an uploaded file name works offline, with no external API call.",
+    "Tutorials are modeled as ordered project steps, so every project doubles as a guide.",
+    "Forms use CSRF protection, input validation and upload restrictions on type and size."
+   ]
+  },
+  "fr": {
+   "tagline": "Une plateforme Laravel pour l'échange de déchets, les projets de recyclage et les événements environnementaux en Tunisie.",
+   "summary": [
+    "Des déchets réutilisables finissent souvent jetés parce que ceux qui les ont et ceux qui pourraient s'en servir ne se rencontrent pas. Waste2Product les met en relation et crée une communauté autour du recyclage.",
+    "Les utilisateurs déclarent des déchets, réservent ceux proposés par d'autres, suivent des projets DIY étape par étape et participent à des ateliers ou des collectes. Les administrateurs gèrent le contenu depuis un back office séparé."
+   ],
+   "features": [
+    [
+     "Déclaration de déchets",
+     "Photos, catégories, localisation en Tunisie et statut, de disponible à collecté."
+    ],
+    [
+     "Réservations",
+     "Les utilisateurs réservent des déchets disponibles et gèrent les leurs depuis un tableau de bord."
+    ],
+    [
+     "Projets DIY",
+     "Guides pas à pas avec difficulté, durée estimée, matériaux et outils pour chaque étape."
+    ],
+    [
+     "Événements et ateliers",
+     "Inscriptions, capacité maximale, suivi des présences, notes et export CSV des participants."
+    ],
+    [
+     "Back office",
+     "Routes d'administration séparées pour gérer déchets, projets, événements et participants."
+    ]
+   ],
+   "how": [
+    [
+     "Backend",
+     [
+      "Laravel avec l'ORM Eloquent et l'authentification intégrée",
+      "Rôles utilisateur et administrateur"
+     ]
+    ],
+    [
+     "Frontend",
+     [
+      "Templates Blade",
+      "Vues séparées pour utilisateurs et administrateurs"
+     ]
+    ],
+    [
+     "Données",
+     [
+      "MySQL, avec SQLite en développement",
+      "Catégories partagées entre déchets et projets"
+     ]
+    ]
+   ],
+   "highlights": [
+    "La détection de catégorie à partir du nom du fichier importé fonctionne hors ligne, sans appel externe.",
+    "Les tutoriels sont modélisés comme des étapes ordonnées de projet : chaque projet sert aussi de guide.",
+    "Les formulaires utilisent la protection CSRF, la validation des entrées et des limites de type et de taille."
+   ]
+  },
+  "ar": {
+   "tagline": "منصة مبنية بـ Laravel لتبادل النفايات ومشاريع إعادة التدوير والفعاليات البيئية في تونس.",
+   "summary": [
+    "كثيرا ما تُرمى نفايات قابلة لإعادة الاستخدام لأن من يملكها لا يلتقي بمن يستطيع الاستفادة منها. تربط Waste2Product بين الطرفين وتبني مجتمعا حول إعادة التدوير.",
+    "يصرّح المستخدمون بالنفايات، ويحجزون ما يعرضه الآخرون، ويتبعون مشاريع اصنعها بنفسك خطوة بخطوة، ويشاركون في الورش وحملات الجمع. يدير المشرفون المحتوى من لوحة إدارة منفصلة."
+   ],
+   "features": [
+    [
+     "التصريح بالنفايات",
+     "صور وتصنيفات ومواقع في تونس وحالة تبدأ من متاح وتنتهي بتم الجمع."
+    ],
+    [
+     "الحجوزات",
+     "يحجز المستخدمون النفايات المتاحة ويديرون نفاياتهم من لوحة شخصية."
+    ],
+    [
+     "مشاريع اصنعها بنفسك",
+     "أدلة خطوة بخطوة مع مستوى الصعوبة والمدة التقديرية والمواد والأدوات لكل خطوة."
+    ],
+    [
+     "الفعاليات والورش",
+     "تسجيل وحد أقصى للمقاعد ومتابعة الحضور وتقييمات وتصدير المشاركين بصيغة CSV."
+    ],
+    [
+     "لوحة الإدارة",
+     "مسارات إدارية منفصلة لإدارة النفايات والمشاريع والفعاليات والمشاركين."
+    ]
+   ],
+   "how": [
+    [
+     "الواجهة الخلفية",
+     [
+      "Laravel مع Eloquent ORM والمصادقة المدمجة",
+      "أدوار للمستخدم والمشرف"
+     ]
+    ],
+    [
+     "الواجهة الأمامية",
+     [
+      "قوالب Blade",
+      "واجهات منفصلة للمستخدمين والمشرفين"
+     ]
+    ],
+    [
+     "البيانات",
+     [
+      "MySQL، مع SQLite أثناء التطوير",
+      "تصنيفات مشتركة بين النفايات والمشاريع"
+     ]
+    ]
+   ],
+   "highlights": [
+    "يعمل اكتشاف التصنيف من اسم الملف المرفوع دون اتصال، ومن غير أي طلب لواجهة خارجية.",
+    "الدروس مصممة كخطوات مرتبة داخل المشاريع، فيصبح كل مشروع دليلا تعليميا أيضا.",
+    "تستخدم النماذج حماية CSRF والتحقق من المدخلات وقيودا على نوع الملفات وحجمها."
+   ]
+  }
+ }
+}

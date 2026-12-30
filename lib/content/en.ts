@@ -155,7 +155,7 @@ export const en = {
   },
   earlier: {
     eyebrow: "Earlier work",
-    heading: "Personal projects, 2023 to 2025",
+    heading: "Personal projects",
     intro: "Built during my ESPRIT years, some alone and some with classmates. Smaller in scope, but this is where the habits came from.",
     code: "Code",
     demo: "Live demo",

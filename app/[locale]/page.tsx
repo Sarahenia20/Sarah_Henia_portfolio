@@ -18,7 +18,7 @@ export default function HomePage({ params }: { params: { locale: string } }) {
       <WorkCards locale={params.locale} t={t} />
       <StackGrid t={t} />
       <Journey t={t} />
-      <EarlierWork t={t} />
+      <EarlierWork locale={params.locale} t={t} />
       <About t={t} />
       <Contact t={t} />
     </>

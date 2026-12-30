@@ -154,7 +154,7 @@ export const fr: Dictionary = {
   },
   earlier: {
     eyebrow: "Travaux antérieurs",
-    heading: "Projets personnels, 2023 à 2025",
+    heading: "Projets personnels",
     intro: "Réalisés pendant mes années à ESPRIT, certains seule, d'autres avec des camarades. Plus modestes, mais c'est là que les habitudes se sont formées.",
     code: "Code",
     demo: "Démo",
