@@ -25,8 +25,8 @@ export const fr: Dictionary = {
     photoAlt: "Portrait de Sarah Henia",
   },
   lens: {
-    label: "Lire cette page en tant que",
-    hint: "Mêmes faits, accent différent.",
+    label: "Vous recrutez pour",
+    hint: "Choisissez un poste : les mêmes faits, centrés sur ce qu'il demande.",
     options: {
       sol: {
         label: "Solutions & gouvernance",
@@ -128,7 +128,7 @@ export const fr: Dictionary = {
       esprit: {
         title: "Diplôme National d'Ingénieur, Informatique",
         org: "ESPRIT, Tunis · sept. 2023 à sept. 2026",
-        text: "Full-stack JavaScript d'abord, puis .NET, Python et cloud. Les projets académiques ci-dessous viennent de ces trois années.",
+        text: "Full-stack JavaScript d'abord, puis .NET, Python et cloud. Les projets personnels ci-dessous viennent de ces trois années.",
       },
       certs: {
         title: "Cisco CCNA, AWS Cloud Practitioner, NVIDIA DLI",
@@ -154,8 +154,8 @@ export const fr: Dictionary = {
   },
   earlier: {
     eyebrow: "Travaux antérieurs",
-    heading: "Projets académiques, 2023 à 2025",
-    intro: "Réalisés à ESPRIT, le plus souvent en équipe et en sprints. Plus modestes, mais c'est là que les habitudes se sont formées.",
+    heading: "Projets personnels, 2023 à 2025",
+    intro: "Réalisés pendant mes années à ESPRIT, certains seule, d'autres avec des camarades. Plus modestes, mais c'est là que les habitudes se sont formées.",
     code: "Code",
     demo: "Démo",
     items: {
