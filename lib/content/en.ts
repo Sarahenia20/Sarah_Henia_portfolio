@@ -26,8 +26,8 @@ export const en = {
     photoAlt: "Portrait of Sarah Henia",
   },
   lens: {
-    label: "Read this page as a",
-    hint: "Same facts, different emphasis.",
+    label: "Hiring for",
+    hint: "Pick a role. Same facts, focused on what that role needs.",
     options: {
       sol: {
         label: "Solutions & governance",
@@ -129,7 +129,7 @@ export const en = {
       esprit: {
         title: "National Diploma of Engineer, Computer Science",
         org: "ESPRIT, Tunis · Sep 2023 to Sep 2026",
-        text: "Full-stack JavaScript first, then .NET, Python and cloud. The academic projects below come from these three years.",
+        text: "Full-stack JavaScript first, then .NET, Python and cloud. The personal projects below come from these three years.",
       },
       certs: {
         title: "Cisco CCNA, AWS Cloud Practitioner, NVIDIA DLI",
@@ -155,8 +155,8 @@ export const en = {
   },
   earlier: {
     eyebrow: "Earlier work",
-    heading: "Academic projects, 2023 to 2025",
-    intro: "Built at ESPRIT, usually in teams and in sprints. Smaller in scope, but this is where the habits came from.",
+    heading: "Personal projects, 2023 to 2025",
+    intro: "Built during my ESPRIT years, some alone and some with classmates. Smaller in scope, but this is where the habits came from.",
     code: "Code",
     demo: "Live demo",
     items: {
